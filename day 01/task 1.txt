@@ -1,0 +1,15 @@
+Task 1 — Explain in Your Own Words
+1. What is programming?
+
+Programming is the process of giving instructions to a computer to perform specific tasks. We write these instructions using programming languages. It helps us create websites, applications, games, and software. Programming also helps solve real-world problems using computers.
+
+2. What is Python and why is it popular?
+
+Python is a high-level programming language used to create different types of software. It is popular because its syntax is simple and easy to understand. Python is used in web development, artificial intelligence, data science, and automation. It also has many useful libraries that make coding easier.
+
+3. What is the difference between Git and GitHub?
+
+Git is a version control system that helps developers track changes in their code. It allows programmers to save different versions of their projects. GitHub is an online platform where developers can upload and share their Git repositories. Git works on your computer, while GitHub helps people collaborate online.
+
+
+
